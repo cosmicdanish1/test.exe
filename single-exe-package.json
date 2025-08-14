@@ -1,0 +1,31 @@
+{
+  "name": "postman-clone-single-installer",
+  "version": "1.0.0",
+  "main": "installer.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.postman.clone.single.installer",
+    "productName": "Postman Clone Installer",
+    "directories": {
+      "output": "single-exe-dist"
+    },
+    "files": [
+      "installer.js",
+      "installer.html"
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "frontend/public/icons/pwa-512x512.png"
+    },
+    "portable": {
+      "artifactName": "Postman-Clone-Installer.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.13.3"
+  }
+}
